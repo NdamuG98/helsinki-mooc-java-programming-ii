@@ -1,0 +1,29 @@
+- Airplane
+    - Identifier
+    - Capacity
+- Flight Information
+    - Airplane used
+    - Departure airport identifier (Place) - ID
+    - Destination Airport identifier (Place) - ID
+
+
+- There can be multiple Airplanes and Flights (??? airport asset control?)
+    - one flight can be used for multiple Flights
+
+
+- Two main operation modes
+    - airport control assets
+        - airplane information
+        - flight information
+
+    - flight information service
+        - printing airplanes
+        - printing flights
+        - printing individual airplane information
+
+    - user input logic
+        - x -> to exit program
+        - invalid input, ask user for input again
+
+- Program execution
+    - the "Main" class within the FlightControl package
